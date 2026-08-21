@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Submit Course Override Request</h2>
+<form method="POST" action="{{ url_for('override_form') }}">
+    {{ form.hidden_tag() }}
+
+    <div class="form-group">
+        {{ form.student_name.label }}
+        {{ form.student_name(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.student_id.label }}
+        {{ form.student_id(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.course_name.label }}
+        {{ form.course_name(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.course_number.label }}
+        {{ form.course_number(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.justification.label }}
+        {{ form.justification(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.submit(class="btn btn-primary") }}
+    </div>
+</form>
+{% endblock %}

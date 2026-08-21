@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="alert alert-success" style="background-color: yellow; color: black; border-color: black;">
+    <strong>Success!</strong> The course override has been submitted.
+</div>
+<a href="{{ url_for('override_form') }}" class="btn" style="background-color: yellow; color: black;"><strong>Submit another request!</strong></a>
+{% endblock %}
